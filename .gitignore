@@ -1,0 +1,5 @@
+/knight
+/build/
+.DS_Store
+/.idea/
+/cmake-build-*/
